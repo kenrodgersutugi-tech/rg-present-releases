@@ -1,457 +1,56 @@
 <!doctype html>
-<html lang="en-GB" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>RG-Present — hymns, scripture and slides for Windows</title>
-    <meta
-      name="description"
-      content="RG-Present puts song words, scripture and slides on the projector during a live service. 3,648 public-domain hymns and the King James Version are already in it, it works with no internet, and it is free to download for Windows 10 and 11."
-    />
-    <link rel="icon" href="assets/icon-256.png" />
-    <link rel="stylesheet" href="assets/site.css" />
-    <meta name="theme-color" content="#0b0f14" />
-    <!-- No trackers, no analytics, no third-party requests of any kind. -->
-  </head>
+<html lang="en-KE"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RG-Present · Church presentation | RG DEVs</title>
+<meta name="description" content="Prepare the order of service on a Windows laptop. Cue hymns, Bible readings and slides privately while the congregation sees the live slide.">
+<meta name="theme-color" content="#f7faff"><meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://kenrodgersutugi-tech.github.io/rg-present-releases/">
+<meta property="og:title" content="RG-Present · Church presentation | RG DEVs"><meta property="og:description" content="Prepare the order of service on a Windows laptop. Cue hymns, Bible readings and slides privately while the congregation sees the live slide.">
+<meta property="og:site_name" content="RG DEVs"><meta property="og:type" content="website"><meta property="og:locale" content="en_KE">
+<meta property="og:url" content="https://kenrodgersutugi-tech.github.io/rg-present-releases/"><meta property="og:image" content="https://kenrodgersutugi-tech.github.io/rg-present-releases/assets/shots/rg-present-operator.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/apps/present.svg">
 
-  <body>
-    <div class="wrap">
-      <header class="topbar">
-        <a class="home" href="index.html"
-          ><img
-            data-logo
-            data-logo-dark="assets/logo-full-dark.svg"
-            data-logo-light="assets/logo-full-light.svg"
-            src="assets/logo-full-dark.svg"
-            alt="RG-Present"
-        /></a>
-        <nav>
-          <a href="index.html" aria-current="page">Overview</a>
-          <a href="index.html#price">Prices</a>
-          <a href="guide.html">Setup guide</a>
-          <a href="download.html">Download</a>
-        </nav>
-        <button class="theme-toggle" id="theme" type="button">Light</button>
-      </header>
+<link rel="preload" as="font" type="font/woff2" href="./assets/type/inter-subset.woff2" crossorigin>
+<link rel="stylesheet" href="./css/styles.css">
+<script src="./js/appearance.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RG-Present", "applicationCategory": "BusinessApplication", "publisher": {"@type": "Organization", "name": "RG DEVs"}, "url": "https://kenrodgersutugi-tech.github.io/rg-present-releases/", "operatingSystem": "Windows", "description": "Prepare the order of service on a Windows laptop. Cue hymns, Bible readings and slides privately while the congregation sees the live slide.", "softwareVersion": "1.9.1", "image": "https://kenrodgersutugi-tech.github.io/rg-present-releases/assets/shots/rg-present-operator.webp", "downloadUrl": "https://github.com/kenrodgersutugi-tech/rg-present-releases/releases/download/v1.9.1/RG-Present-Setup-1.9.1.exe"}</script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top"><div class="bar wrap"><a class="logo" href="https://rgdevs-nine.vercel.app/" aria-label="RG DEVs home"><img src="./assets/rg-devs-icon-512.png" width="34" height="34" alt="">RG DEVs</a>
+<nav id="links" aria-label="Main"><a href="https://rgdevs-nine.vercel.app/#software">Products</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="guide.html">Setup guide</a><a href="download.html">Install options</a></nav>
+<div class="tools"><a class="navdl" href="#download">Download</a><button class="tool" data-theme-btn aria-label="Change appearance"><svg class="ui moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M21 13.3A9 9 0 0 1 10.7 3 9.2 9.2 0 1 0 21 13.3Z"/></svg><svg class="ui sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></svg></button>
+<button class="tool mob" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg class="ui menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M3 8h18m-18 8h18"/></svg><svg class="ui close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div></div></header>
+ <main id="main" data-item="rg-present">
+ <section class="overview"><canvas class="water" aria-hidden="true"></canvas>
+ <div class="wrap split">
+ <div class="copy"><img class="appicon large rg-present" width="50" height="50" src="./assets/apps/present.svg" alt=""><h1>RG-Present</h1><p>Prepare the order of service on a Windows laptop. Cue hymns, Bible readings and slides privately while the congregation sees the live slide.</p>
+ <div class="actions"><a class="button blue" href="https://github.com/kenrodgersutugi-tech/rg-present-releases/releases/download/v1.9.1/RG-Present-Setup-1.9.1.exe"><svg class="ui download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download for Windows</a><a class="textlink" href="RG-Present-Setup-Guide.pdf"><svg class="ui book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 6c-3-2.4-7-2.5-10-1.5v14c3-1 7-.9 10 1.5 3-2.4 7-2.5 10-1.5v-14c-3-1-7-.9-10 1.5V20"/></svg> Setup guide</a></div>
+ <div class="app-hero-meta" data-meta>Windows · v1.9.1 · 120 MB</div></div>
+ <div class="viewer" aria-label="RG-Present screenshots">
+ <button class="pane glass" data-expand aria-label="Enlarge screenshot"><img src="./assets/shots/rg-present-operator.webp" alt="RG-Present · Operator view" fetchpriority="high"><span><svg class="ui zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span></button>
+ <div class="viewerbar glass"><button type="button" class="round glass" aria-label="Previous screenshot" data-step="prev"><svg class="ui prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><span data-caption aria-live="polite">Operator view</span>
+ <div class="picks"><button class="pick" data-image="./assets/shots/rg-present-operator.webp" aria-label="Operator view" aria-pressed="true"></button><button class="pick" data-image="./assets/shots/rg-present-scripture.webp" aria-label="Scripture" aria-pressed="false"></button><button class="pick" data-image="./assets/shots/rg-present-audience.webp" aria-label="Projector view" aria-pressed="false"></button></div><button type="button" class="round glass" aria-label="Next screenshot" data-step="next"><svg class="ui next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+ </div>
+ <dialog class="lightbox" aria-label="RG-Present gallery"><div class="lightbar"><span data-caption>Operator view</span>
+ <button type="button" class="round glass" aria-label="Previous image" data-step="prev"><svg class="ui prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" class="round glass" aria-label="Next image" data-step="next"><svg class="ui next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button class="tool" aria-label="Close screenshot" data-dismiss><svg class="ui close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+ <img alt="Expanded screenshot" class="fullshot"></dialog>
+ </div><button class="still glass" aria-label="Pause animation" data-pause><svg class="ui pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M9 5v14m6-14v14" stroke-width="3"/></svg><svg class="ui play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="m7 4 12 8-12 8Z"/></svg></button></section>
+ <div id="about-app"><section class="wrap focus"><div class="story-text"><h2>Projector output</h2><p>The operator can check the next slide, search scripture or edit the service while the current slide stays on the projector. A separate stage display can show the next line for the musicians.</p></div><a class="story-shot" href="./assets/shots/rg-present-audience.webp"><img src="./assets/shots/rg-present-audience.webp" alt="RG-Present · Projector view" loading="lazy" decoding="async"></a></section></div>
+ <section class="wrap pair" id="features"><h2>Features</h2><div><details class="qa" id="library"><summary>Hymns and scripture</summary><div class="detail"><div><h4>3,648 hymns</h4><p>The Christian Hymn Book, Sacred Songs &amp; Solos, the Methodist Hymn Book, the Otterbein Hymnal, the Open Hymnal and Iuku ria Rwimbo in Kimeru.</p></div><div><h4>The King James Version</h4><p>All 31,102 verses, one at a time with the reference big enough to read from the back row. Add a second translation for bilingual services.</p></div></div></details><details class="qa" id="project"><summary>Projection and media</summary><div class="detail"><div><h4>Pictures, video, PowerPoint</h4><p>Backgrounds and video fill the screen edge to edge. Decks come in as pictures so they still show on Sunday.</p></div><div><h4>Stage display</h4><p>The current slide, the next one, a clock and notes for the people at the front, on a screen the congregation never sees.</p></div><div><h4>Countdowns and messages</h4><p>A countdown to the start of the service, and a message across the screen without losing the slide underneath.</p></div></div></details><details class="qa" id="service"><summary>Service planning</summary><div class="detail"><div><h4>Nothing interrupts a service</h4><p>No update prompts, no restarts and no boxes while something is on the screen. A lapsed licence never stops a service already running.</p></div><div><h4>Saved services</h4><p>Every service is kept, searchable and reusable, with the order printable for the people leading it.</p></div><div><h4>Optional AI helpers</h4><p>With your own Google key: find a hymn you half remember, readings for a theme, or a draft order of service.</p></div></div></details></div></section>
+ <section class="wrap section pricing" id="pricing"><span id="price"></span><h2>Pricing</h2><p>Try the app for 14 days. A licence covers one PC. The Sunday plan lasts seven days. Pay by M-Pesa in the app or contact support for a Microsoft Store licence key.</p><div class="plans"><div class="plan"><h3>One Sunday</h3><p>KES 300</p></div><div class="plan"><h3>One month</h3><p>KES 700</p></div><div class="plan"><h3>One year</h3><p>KES 7,000</p></div><div class="plan"><h3>Lifetime</h3><p>KES 30,000</p></div></div></section>
+ <div class="fog" id="download"><section class="wrap section install">
+ <div><h2>Get RG-Present</h2><p class="note">RG DEV Industries edition with 3,648 hymns and the King James Bible.</p><div class="actions"><a class="button blue" href="https://github.com/kenrodgersutugi-tech/rg-present-releases/releases/download/v1.9.1/RG-Present-Setup-1.9.1.exe"><svg class="ui download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download for Windows</a><a class="button clear glass" href="https://apps.microsoft.com/detail/9NQ687HLV0B2">Get it from Microsoft Store</a></div>
+ <dl class="info"><div><dt>Version</dt><dd data-field="Version">1.9.1</dd></div><div><dt>Released</dt><dd data-field="Released">15 November 2026</dd></div><div><dt>Size</dt><dd data-field="Size">120 MB</dd></div><div><dt>File</dt><dd data-field="File">RG-Present-Setup-1.9.1.exe</dd></div></dl><p class="note">Windows may show a publisher warning. Check the source and release details before installing.</p><details class="hash"><summary>SHA-256 checksum</summary><code class="checksum">20db5cba58538c0b284e9ad77011c200daea50b3ece2aba2ddd06777bd71331d</code></details></div>
+ <div><h3>What you need</h3><ul><li>Windows 10 or 11, 64-bit, 4 GB of memory (8 GB is more comfortable)</li><li>A projector or TV on HDMI, set to Extend</li><li>About 400 MB of disk, plus room for your pictures and video</li><li>Internet once, to download</li></ul><div id="guide"><a class="textlink" href="RG-Present-Setup-Guide.pdf"><svg class="ui book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 6c-3-2.4-7-2.5-10-1.5v14c3-1 7-.9 10 1.5 3-2.4 7-2.5 10-1.5v-14c-3-1-7-.9-10 1.5V20"/></svg> Setup guide (PDF)</a></div></div>
+ </section></div>
+ <section id="get-started" class="wrap section start"><h2>Getting started</h2><ol><li><h3>Install</h3><p>Download the installer (or get it from the Microsoft Store) and run it on the church laptop.</p></li><li><h3>Connect the projector</h3><p>Plug in HDMI, press Windows + P and choose Extend.</p></li><li><h3>Go live</h3><p>Open RG-Present, press Output, then double-click a hymn to put it on the screen.</p></li></ol></section>
+ <section class="wrap pair" id="faq"><h2>Questions</h2><div><details class="qa"><summary>Does it need internet?</summary><p>No. The hymns, the Bible, your media and your services are all on the machine. Only the web browser, the update check and buying a licence need a connection.</p></details><details class="qa"><summary>What happens to my songs when I update?</summary><p>They are kept. Install the new version over the top. Songs, saved services, imported Bibles and media live in their own folder that an update never touches.</p></details><details class="qa"><summary>Installer or Microsoft Store?</summary><p>Same program. The installer updates itself and you pay inside the app. The Store copy is signed by Microsoft, so use it where installers are blocked; it is licensed with a key.</p></details><details class="qa"><summary>What if the licence runs out during a service?</summary><p>The service carries on to the end. Only the next thing to go up waits. The library, editing and printing keep working without a licence.</p></details><details class="qa"><summary>What if M-Pesa is down or the church has no internet?</summary><p>Open the panel M-Pesa not working, or no internet? in the licence box and send RG DEVs the code it shows. We send back a key, or a licence for that one computer that you paste in with no internet at all.</p></details><details class="qa"><summary>Can I add NIV or another translation?</summary><p>Yes, if your church holds a licence for it: Settings → Import Bible. Only public-domain Bibles are shipped.</p></details></div></section>
+ <section class="wrap pair" id="docs"><h2>Resources</h2><div class="doc-links"><a href="guide.html#older">Move a song library to this edition ↗</a><a href="../rg-present-downloads/">RG DEVs edition ↗</a><a href="https://rgdevs-nine.vercel.app/apps/rg-present">Portfolio listing <svg class="ui ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="./guide.html">Read the setup guide online <svg class="ui ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/kenrodgersutugi-tech/rg-present-releases/releases">Release notes and all versions <svg class="ui ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://apps.microsoft.com/detail/9NQ687HLV0B2">Microsoft Store listing <svg class="ui ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="./download.html">Windows download information <svg class="ui ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="RG-Present-Setup-Guide.pdf">Setup guide (PDF) <svg class="ui download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></a></div></section></main>
+ <footer id="support"><div class="wrap">
+<div class="foot-top"><div><a class="logo" href="https://rgdevs-nine.vercel.app/" aria-label="RG DEVs home"><img src="./assets/rg-devs-icon-512.png" width="34" height="34" alt="">RG DEVs</a><p>Meru, Kenya</p></div><div><h3>Products</h3><div class="foot-apps"><a href="https://rgdevs-nine.vercel.app/apps/rg-dev-pos">RG Dev POS</a><a href="https://rgdevs-nine.vercel.app/apps/rg-dev-pos-android">RG Dev POS for Android</a><a href="https://rgdevs-nine.vercel.app/apps/rg-present">RG-Present</a><a href="https://rgdevs-nine.vercel.app/apps/rg-hotelos">RG HotelOS</a><a href="https://rgdevs-nine.vercel.app/apps/herdly">Herdly</a><a href="https://rgdevs-nine.vercel.app/apps/herdly-pro">Herdly Pro</a><a href="https://rgdevs-nine.vercel.app/apps/rg-pharma-pos">RG Pharma-POS</a></div></div>
+<div><h3>Support</h3><a href="mailto:rgdev.ke@gmail.com">rgdev.ke@gmail.com</a><a href="tel:+254140205383">+254 140 205 383</a><a href="https://wa.me/254140205383">WhatsApp <svg class="ui ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div><div class="foot-base"><span>© 2026 RG DEVs</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#main">Back to top ↑</a></div></div></footer>
+<script src="./js/page.js" defer></script>
+<script src="./js/channel.js" defer></script>
 
-      <div class="hero">
-        <h1>Put the words on the screen, without the fuss.</h1>
-        <p class="lede">
-          RG-Present shows song words, scripture, slides and video on your projector during a
-          live service. It works with no internet, starts fast, and keeps the congregation
-          looking at the slide — never at your desktop.
-        </p>
-
-        <div class="actions">
-          <a class="btn" href="download.html">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M12 3v12" />
-              <path d="m7 10 5 5 5-5" />
-              <path d="M5 21h14" />
-            </svg>
-            Download for Windows
-          </a>
-          <a class="btn quiet" href="guide.html">Read the setup guide</a>
-        </div>
-
-        <p class="meta" data-release="summary">Checking for the latest version…</p>
-      </div>
-
-      <section>
-        <figure>
-          <img
-            src="assets/shot-operator.webp"
-            alt="The RG-Present operator screen: the order of service down the left, the slides of the chosen hymn in the middle, and the preview and live monitors on the right."
-            width="1366"
-            height="768"
-          />
-          <figcaption>
-            One window, four jobs: the order of service, the slides, what is coming next, and what
-            the congregation can see right now. The audience screen is a second window of its own,
-            on the projector.
-          </figcaption>
-        </figure>
-      </section>
-
-      <section>
-        <h2 class="big">It follows the way a service actually runs</h2>
-        <p class="section-lede">
-          Find it, put it in the order of service, cue it, send it to the screen. The same four
-          steps whether it is a hymn, a reading, a notice, a video or somebody's PowerPoint.
-        </p>
-        <div class="grid pair">
-          <div class="card">
-            <h3>1 &middot; Find it</h3>
-            <p>
-              Type a hymn number, a title, an English title or any line you can remember. Type
-              <strong>jn 3 16</strong> or <strong>Ps 23</strong> for a reading. Results appear as
-              you type, even with thousands of songs in the library.
-            </p>
-          </div>
-          <div class="card">
-            <h3>2 &middot; Build the order</h3>
-            <p>
-              Drag what you need into the service, give the lines the names your church uses —
-              First reading, Offertory, Notices — and group them under headings. Save it, print
-              it, open last year's at Christmas.
-            </p>
-          </div>
-          <div class="card">
-            <h3>3 &middot; Cue it</h3>
-            <p>
-              Preview shows the operator what is coming without touching the projector. Double-tap
-              anything in the library and it goes straight to the screen, which is what you want
-              when the pastor names a verse you were not expecting.
-            </p>
-          </div>
-          <div class="card">
-            <h3>4 &middot; Run it</h3>
-            <p>
-              <kbd>Space</kbd> for the next slide, <kbd>B</kbd> to black the screen,
-              <kbd>C</kbd> to leave the background and take the words away. The next slide and its
-              background are ready before you ask for them.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <h2 class="big">What comes with it</h2>
-        <p class="section-lede">
-          Everything below is already in the download. Nothing to set up an account for, and
-          nothing that stops working when the internet does.
-        </p>
-        <div class="grid">
-          <div class="card">
-            <h3>3,648 hymns</h3>
-            <p>
-              The Christian Hymn Book, Sacred Songs &amp; Solos, the Wesleyan Methodist Hymn Book,
-              the Otterbein Hymnal, the Open Hymnal and Iuku ria Rwimbo in Kimeru. All public
-              domain, each one keeping its source and copyright line.
-            </p>
-          </div>
-          <div class="card">
-            <h3>The King James Version</h3>
-            <p>
-              All 31,102 verses, going on the screen one verse at a time with the reference big
-              enough to read from the back row. Put a second translation on the same slide for a
-              bilingual congregation. Translations your church is licensed to use can be imported.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Pictures and video that fill the screen</h3>
-            <p>
-              A background or a video fills the projector edge to edge — no black bars, whatever
-              shape the file is. Video has its own play, loop and sound buttons while it is live.
-            </p>
-          </div>
-          <div class="card">
-            <h3>PowerPoint and PDF</h3>
-            <p>
-              A deck is brought in as pictures, one per slide, so it still shows on Sunday after
-              the laptop it was made on has gone home. Drop it in the service beside the hymns.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Themes you can change</h3>
-            <p>
-              Font, size, colour, alignment, shadow, the safe area and the background. Give
-              scripture a theme of its own so a reading never looks like a hymn.
-            </p>
-          </div>
-          <div class="card">
-            <h3>A stage display for the musicians</h3>
-            <p>
-              The current slide, the one coming next, a clock and the notes you left for the
-              people at the front — on a screen the congregation never sees.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Music under the service</h3>
-            <p>
-              Play something quietly before the service and fade it out when the first slide goes
-              up. It keeps playing while you work, and stops when you say so.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Countdowns and messages</h3>
-            <p>
-              A countdown to the start of the service, and a message you can put across the screen
-              — a car to move, a child to collect — without losing the slide underneath.
-            </p>
-          </div>
-          <div class="card">
-            <h3>A browser that stays off the projector</h3>
-            <p>
-              Search the web in a window of its own, on your screen, then show the page to the
-              congregation only when you choose to. The open web can never reach the service.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Your own songs</h3>
-            <p>
-              Type them in, or import a folder of TXT, CSV, Word or PowerPoint files. Colour,
-              italicise or resize single words. Verses, choruses and bridges are picked out for
-              you.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Saved services</h3>
-            <p>
-              Every service is kept, searchable and reusable, with the order printable for the
-              people leading it. A power cut does not lose your morning's work.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Updates that wait their turn</h3>
-            <p>
-              A new version downloads quietly and installs when you close the program — never
-              during a service. Your songs, services and settings are kept separately and are
-              never touched by an update.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <figure>
-          <img
-            src="assets/shot-scripture.webp"
-            alt="The scripture tab of the RG-Present library: a translation picker, the list of books, the chapters of the chosen book, and its verses ready to tap."
-            width="1366"
-            height="768"
-            loading="lazy"
-          />
-          <figcaption>
-            Readings: pick the book, the chapter and the verses, or just type the reference. Drag
-            down the list for a range, double-tap a verse to put it on the screen now.
-          </figcaption>
-        </figure>
-      </section>
-
-      <section>
-        <h2 class="big">The congregation only sees the finished thing</h2>
-        <p class="section-lede">
-          The rules the program is built on, in the order they matter.
-        </p>
-        <figure style="margin-bottom: 28px">
-          <img
-            src="assets/shot-audience.webp"
-            alt="The audience screen: a verse of Amazing Grace in large white type on a dark blue background, with the hymn number and title small at the bottom."
-            width="1280"
-            height="720"
-            loading="lazy"
-          />
-          <figcaption>
-            The projector, at the same moment as the picture above: the slide and nothing else. No
-            cursor, no window frame, no toolbar.
-          </figcaption>
-        </figure>
-        <ul class="plain">
-          <li>
-            <strong>No cursors, no dialogs, no error messages on the projector.</strong> If
-            something goes wrong it is reported on the operator's screen, and the audience screen
-            stays on its last good slide.
-          </li>
-          <li>
-            <strong>Nothing interrupts a live service.</strong> No update prompts, no restarts, no
-            boxes to dismiss while something is on the screen.
-          </li>
-          <li>
-            <strong>It works with no internet.</strong> The hymns, the Bible, your media and your
-            services are all on the machine. Only the web browser and the update check need a
-            connection.
-          </li>
-          <li>
-            <strong>The next slide is instant.</strong> It and its background are prepared before
-            you press the key.
-          </li>
-          <li>
-            <strong>It fits the laptop you already have.</strong> The whole window works at
-            1366&times;768 — the common church laptop here — and scales up from there.
-          </li>
-          <li>
-            <strong>Only legal content is shipped.</strong> Every bundled hymn book and Bible is
-            public domain, and keeps its source and licence with it. A translation your church
-            holds a licence for is imported by you, never shipped by us.
-          </li>
-        </ul>
-      </section>
-
-      <section>
-        <h2 class="big">Optional: the helpers, using your own Google key</h2>
-        <p class="section-lede">
-          RG-Present is complete without this, and it is switched off until you paste a key of your
-          own into Settings. Nothing is sent anywhere until you ask a question.
-        </p>
-        <div class="grid two">
-          <div class="card">
-            <h3>Find a hymn you half remember</h3>
-            <p>
-              Describe it — &ldquo;something about the river for a baptism&rdquo; — and get
-              suggestions <em>from your own library</em>, with the hymn numbers, ready to add.
-              Nothing is invented: if it is not in your library, it is not offered.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Readings for a theme</h3>
-            <p>
-              Ask for passages about forgiveness and you get references, which your own Bible then
-              supplies the words for. The words on the screen always come from the translation
-              installed on your machine, never from a model.
-            </p>
-          </div>
-          <div class="card">
-            <h3>A plan for the whole service</h3>
-            <p>
-              Describe the Sunday and get a draft order — hymns, readings, notices — which you
-              then edit like any other service. You decide what stays.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Notes into slides, and backgrounds</h3>
-            <p>
-              Paste the notices and have them broken into slides. Generate a background picture
-              from the theme of the service, if your Google account has image generation enabled.
-            </p>
-          </div>
-        </div>
-        <p class="meta">
-          The key is kept on your own computer, is only ever sent to Google, and can be removed in
-          Settings at any time. See the <a href="privacy.html">privacy policy</a> for exactly what
-          leaves the machine.
-        </p>
-      </section>
-
-      <section>
-        <h2 class="big">Already running an older RG-Present?</h2>
-        <p class="section-lede">
-          Install this over the top. Your songs, saved services, imported Bibles and media are kept
-          where they are, and the first run offers to bring an older library across for you.
-          Nothing is deleted and nothing is overwritten.
-        </p>
-        <div class="actions">
-          <a class="btn small quiet" href="guide.html#older">What happens to my songs</a>
-        </div>
-      </section>
-
-      <section id="price">
-        <h2 class="big">What it costs</h2>
-        <p class="section-lede">
-          Free for the first two weeks, then whichever of these suits your church. Pay from inside
-          the program with M-Pesa and the licence turns on by itself; no card, no account, no
-          waiting for anyone at RG Devs to do anything.
-        </p>
-        <div class="grid pair">
-          <div class="card">
-            <h3>One Sunday &mdash; KES 300</h3>
-            <p>
-              Seven days from the moment you pay, so the Saturday setup and the Sunday service are
-              both covered. For a church that only needs it now and then.
-            </p>
-          </div>
-          <div class="card">
-            <h3>One month &mdash; KES 700</h3>
-            <p>Every service for a month, including the midweek ones. The usual choice.</p>
-          </div>
-          <div class="card">
-            <h3>One year &mdash; KES 7,000</h3>
-            <p>Twelve months for the price of ten.</p>
-          </div>
-          <div class="card">
-            <h3>Lifetime &mdash; KES 30,000</h3>
-            <p>Paid once. No renewals, ever.</p>
-          </div>
-        </div>
-        <ul class="plain" style="margin-top: 20px">
-          <li>
-            <strong>Two weeks free, on every computer.</strong> The full program, nothing held
-            back, no payment details asked for.
-          </li>
-          <li>
-            <strong>Already using RG-Present?</strong> It keeps working free on that computer for
-            90 days after the update reaches you, so no church is ever caught out on a Sunday.
-          </li>
-          <li>
-            <strong>A licence covers one computer.</strong> A second machine in the same church
-            needs its own. Ask us if you are moving to a new laptop and we will move the licence.
-          </li>
-          <li>
-            <strong>Nothing stops mid-service.</strong> If a licence runs out while a hymn is on
-            the screen, the service carries on to the end. Only the next thing to go up waits.
-          </li>
-          <li>
-            <strong>Everything else keeps working without a licence</strong> &mdash; the library,
-            editing songs, building and printing the order of service. Only the projector waits.
-          </li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>What you need</h2>
-        <div class="grid pair">
-          <div class="card">
-            <h3>Windows 10 or 11, 64-bit</h3>
-            <p>
-              Any laptop from the last decade or so. RG-Present does not run on 32-bit Windows,
-              macOS or Linux.
-            </p>
-          </div>
-          <div class="card">
-            <h3>4 GB of memory</h3>
-            <p>
-              8 GB is more comfortable if other things are running during the service. Built-in
-              Intel graphics are fine.
-            </p>
-          </div>
-          <div class="card">
-            <h3>A second screen</h3>
-            <p>
-              A projector or TV on HDMI, set to <strong>Extend</strong> rather than Duplicate, so
-              the congregation sees the slides and you keep your controls.
-            </p>
-          </div>
-          <div class="card">
-            <h3>About 400 MB of disk</h3>
-            <p>
-              Plus room for your own pictures and video. Your library and settings live in a folder
-              of their own, so an update never touches them.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Help</h2>
-        <dl class="support">
-          <dt>Setup guide</dt>
-          <dd><a href="guide.html">Read it here</a>, or download the PDF to print</dd>
-          <dt>Email</dt>
-          <dd><a data-link="email" href="#">-</a></dd>
-          <dt>All versions</dt>
-          <dd><a data-link="releases" href="#" rel="noopener">Release history and older builds</a></dd>
-        </dl>
-      </section>
-
-      <footer class="site">
-        <span>RG-Present is made by RG Devs in Kenya.</span>
-        <span class="spacer"></span>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <span>&copy; <span data-year>2026</span> RG Devs</span>
-      </footer>
-    </div>
-
-    <script src="assets/site.js"></script>
-  </body>
-</html>
+</body></html>
